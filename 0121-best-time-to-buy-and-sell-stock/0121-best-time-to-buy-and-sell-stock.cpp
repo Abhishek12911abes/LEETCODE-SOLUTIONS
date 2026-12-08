@@ -12,12 +12,12 @@ public:
         int take=0,skip=0;
 
         if(buy){
-            take+=-nums[idx]+solve(nums,0,limit,idx+1);
-            skip+=solve(nums,1,limit,idx+1);
+            take=-nums[idx]+solve(nums,0,limit,idx+1);
+            skip=solve(nums,1,limit,idx+1);
         }
         else{
-            take+=nums[idx]+solve(nums,1,limit-1,idx+1);
-            skip+=solve(nums,0,limit,idx+1);
+            take=nums[idx]+solve(nums,1,limit-1,idx+1);
+            skip=solve(nums,0,limit,idx+1);
         }
         return dp[buy][limit][idx]=max(take,skip);
     }
