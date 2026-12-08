@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1854-maximum-population-year](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/1854-maximum-population-year) |
+| [2256-minimum-average-difference](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2256-minimum-average-difference) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2848-points-that-intersect-with-cars) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2140-solving-questions-with-brainpower](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2140-solving-questions-with-brainpower) |
 | [2191-sort-the-jumbled-numbers](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2191-sort-the-jumbled-numbers) |
+| [2256-minimum-average-difference](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
