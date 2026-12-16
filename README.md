@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/0877-stone-game) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/0918-maximum-sum-circular-subarray) |
 | [0931-minimum-falling-path-sum](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/0931-minimum-falling-path-sum) |
+| [0935-knight-dialer](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/0935-knight-dialer) |
 | [0940-distinct-subsequences-ii](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/0940-distinct-subsequences-ii) |
 | [0983-minimum-cost-for-tickets](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/0983-minimum-cost-for-tickets) |
 | [1025-divisor-game](https://github.com/Abhishek12911abes/LEETCODE-SOLUTIONS/tree/master/1025-divisor-game) |
